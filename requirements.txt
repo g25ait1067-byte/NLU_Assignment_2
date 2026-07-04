@@ -1,0 +1,16 @@
+transformers==4.40.2
+tokenizers==0.19.1
+accelerate==0.30.1
+peft==0.11.1
+sentencepiece
+sacremoses
+sacrebleu
+bert-score
+pandas
+numpy
+torch
+tqdm
+matplotlib
+seaborn
+scikit-learn
+indictranstoolkit @ git+https://github.com/VarunGumma/IndicTransToolkit.git
